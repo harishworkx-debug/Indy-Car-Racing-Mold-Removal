@@ -69,9 +69,9 @@ export default function Home() {
             </h1>
 
             <p className="text-navy-200 text-lg md:text-xl leading-relaxed mb-8 max-w-xl animate-fade-in-up">
-              Mold and moisture problems can affect any property. Our team provides
-              professional mold assessment and remediation to help Indianapolis property
-              owners address visible mold and moisture-related concerns.
+              Dedicated residential and commercial building mold inspection, moisture mapping,
+              and containment-based remediation in Indianapolis &amp; Speedway, IN.
+              (Building &amp; property services only — not automotive.)
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 animate-fade-in-up">

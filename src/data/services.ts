@@ -43,9 +43,9 @@ export const services: ServiceDetail[] = [
     title: 'Professional Mold Removal',
     shortTitle: 'Mold Removal',
     h1: 'Mold Removal Services in Indianapolis',
-    metaTitle: 'Mold Removal in Indianapolis, IN | Indy Car Racing Mold Removal Experts',
+    metaTitle: 'Mold Removal Indianapolis, IN | Safe Containment & HEPA Extraction',
     metaDescription:
-      'Professional mold removal in Indianapolis, IN. Containment, HEPA filtration, antimicrobial sanitization, and moisture control. Call 463-220-1284.',
+      'Need mold removal in Indianapolis, IN? We provide negative-air containment, HEPA filtration, and physical mold extraction for homes & businesses. Call 463-220-1284.',
     heroImage: IMAGES.protectiveGear,
     heroImageAlt:
       'Certified technician in full PPE performing mold removal treatment indoors using specialized HEPA equipment.',
@@ -203,9 +203,9 @@ export const services: ServiceDetail[] = [
     title: 'Complete Mold Remediation',
     shortTitle: 'Mold Remediation',
     h1: 'Mold Remediation in Indianapolis',
-    metaTitle: 'Mold Remediation in Indianapolis, IN | Indy Car Racing Mold Removal Experts',
+    metaTitle: 'Mold Remediation Indianapolis, IN | IICRC S520 Structural & Air Care',
     metaDescription:
-      'Comprehensive mold remediation in Indianapolis, IN. Full containment, root-cause moisture correction, and IICRC S520 protocols. Call 463-220-1284.',
+      'Full-scope mold remediation in Indianapolis, IN. Root-cause moisture control, containment, and IICRC S520 protocols for residential & commercial properties. Call 463-220-1284.',
     heroImage: IMAGES.workerPPE,
     heroImageAlt:
       'Remediation technician wearing full PPE and particulate respirator performing indoor environmental mold remediation.',
@@ -363,9 +363,9 @@ export const services: ServiceDetail[] = [
     title: 'Professional Mold Inspection',
     shortTitle: 'Mold Inspection',
     h1: 'Professional Mold Inspection in Indianapolis',
-    metaTitle: 'Mold Inspection in Indianapolis, IN | Indy Car Racing Mold Removal Experts',
+    metaTitle: 'Mold Inspection Indianapolis, IN | Moisture Mapping & Detection',
     metaDescription:
-      'Thorough mold inspection in Indianapolis, IN. Non-invasive moisture meters, thermal infrared cameras, and clear reports. Call 463-220-1284.',
+      'Thorough mold inspection & detection in Indianapolis, IN. Thermal imaging, moisture meters, and clear written reports. Call 463-220-1284.',
     heroImage: IMAGES.inspection,
     heroImageAlt:
       'Certified inspector using professional moisture detection equipment to evaluate indoor mold risks.',
@@ -498,6 +498,11 @@ export const services: ServiceDetail[] = [
         question: 'Do you inspect crawl spaces and attics during the mold inspection?',
         answer:
           'Yes. Crawl spaces and attics are prime locations for hidden moisture intrusion and microbial amplification. Unless an area is deemed structurally unsafe or physically inaccessible, these spaces are thoroughly evaluated.',
+      },
+      {
+        question: 'Mold Inspection vs. Mold Testing: What is the difference?',
+        answer:
+          'A mold inspection is a comprehensive visual, thermal imaging, and moisture-meter investigation to locate active mold growth and hidden water intrusion pathways. Mold testing typically refers to air or surface sampling sent to a laboratory. We perform thorough non-invasive inspections and moisture detection; when independent third-party lab sampling or post-remediation clearance testing is needed, we coordinate with certified industrial hygienists to ensure unbiased results.',
       },
     ],
     relatedServices: [

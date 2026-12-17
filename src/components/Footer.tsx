@@ -46,9 +46,13 @@ export default function Footer() {
                 </div>
               </div>
             </Link>
-            <p className="text-sm text-navy-400 leading-relaxed mb-6">
+            <p className="text-sm text-navy-400 leading-relaxed mb-4">
               Professional mold inspection, assessment, and remediation services based in
               Indianapolis, Indiana. Helping local homeowners and businesses resolve moisture and mold issues.
+            </p>
+            <p className="text-xs text-navy-500 leading-relaxed mb-6">
+              Residential &amp; commercial buildings only. We do not service vehicles/automobiles,
+              nor do we perform lead paint or asbestos testing.
             </p>
             <div className="space-y-2 text-sm">
               <a

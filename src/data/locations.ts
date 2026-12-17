@@ -46,13 +46,13 @@ export const locations: LocationDetail[] = [
       'Indianapolis experiences extreme seasonal weather swings, from muggy summer humidity with 80%+ dew points to winter freeze-thaw cycles and spring storms. These conditions heavily impact local residential and commercial building envelopes. Aging municipal stormwater lines in historic urban districts can cause sewer backups and hydrostatic pressure around basements, while high summer humidity frequently condenses on cool crawl space surfaces and sub-grade foundations across Marion County.',
     neighborhoods: [
       'Downtown & Mass Ave Corridor',
-      'Broad Ripple & Midtown',
+      'Broad Ripple & Midtown (46220)',
       'Meridian-Kessler & Butler-Tarkington',
       'Fountain Square & Fletcher Place',
-      'Speedway & West Indianapolis',
+      'Speedway & West Indianapolis (46224)',
       'Pike Township & Northwest Suburbs',
       'Irvington & East Historic District',
-      'Washington Township Neighborhoods',
+      'Washington Township & North Indy (46220 / 46240)',
     ],
     propertyLandscape:
       'Indianapolis features an architectural blend ranging from 1900s limestone and fieldstone basements in historic core neighborhoods to 1950s slab-on-grade ranches and contemporary multi-story infill construction. Historic foundations frequently suffer from porous masonry weeping, while suburban properties often contend with high water tables and crawlspace humidity condensation.',
@@ -104,8 +104,8 @@ export const locations: LocationDetail[] = [
     slug: 'carmel-in',
     city: 'Carmel',
     state: 'Indiana',
-    h1: 'Mold Inspection & Removal in Carmel, Indiana',
-    metaTitle: 'Mold Inspection in Carmel, IN | Indy Car Racing Mold Removal Experts',
+    h1: 'Mold Removal & Inspection in Carmel, Indiana',
+    metaTitle: 'Mold Removal & Inspection in Carmel, IN | Mold Removal Speedway',
     metaDescription:
       'Comprehensive mold inspection, finished basement assessment, and remediation in Carmel, IN. Tailored solutions for Hamilton County properties. Call 463-220-1284.',
     heroImage: IMAGES.indianapolisCanal,
@@ -173,8 +173,8 @@ export const locations: LocationDetail[] = [
     slug: 'fishers-in',
     city: 'Fishers',
     state: 'Indiana',
-    h1: 'Mold Inspection & Removal in Fishers, Indiana',
-    metaTitle: 'Mold Inspection in Fishers, IN | Indy Car Racing Mold Removal Experts',
+    h1: 'Mold Remediation & Inspection in Fishers, Indiana',
+    metaTitle: 'Mold Remediation & Inspection in Fishers, IN | Mold Removal Speedway',
     metaDescription:
       'Certified mold inspection, crawl space moisture mitigation, and remediation in Fishers, IN. Serving Geist, Saxony, and Nickel Plate areas. Call 463-220-1284.',
     heroImage: IMAGES.indianapolisSkyline,

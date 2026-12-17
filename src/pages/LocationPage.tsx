@@ -232,15 +232,15 @@ export default function LocationPage() {
           <div className="max-w-3xl mx-auto text-center mb-10">
             <p className="eyebrow mb-2">Comprehensive Solutions</p>
             <h2 className="heading-3 text-navy-900 mb-4">
-              Mold Services Available in {location.city}, IN
+              Core Mold Services in {location.city}, IN
             </h2>
             <p className="text-navy-600 leading-relaxed">
-              We provide full-spectrum mold inspection, moisture testing, and remediation services for residential and commercial property owners in {location.city}. Explore any specific service below:
+              Our primary mold inspection, basement assessment, and remediation services for residential and commercial buildings in {location.city}:
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-            {services.map((srv) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+            {services.slice(0, 4).map((srv) => (
               <Link
                 key={srv.slug}
                 to={`/${srv.slug}`}
