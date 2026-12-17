@@ -22,7 +22,7 @@ export const generalFaqs: FAQItem[] = [
     category: 'Remediation Basics',
     question: 'Can household bleach effectively kill mold on drywall, wood, or framing?',
     answer:
-      'No. The EPA and IICRC advise against using bleach on porous materials like drywall and framing lumber. Bleach consists largely of water; the chlorine chemical stays on the surface while water penetrates into porous fibers, actually feeding dormant fungal hyphae and triggering aggressive regrowth. Professional remediation utilizes EPA-registered penetrating fungicidal biocides and physical extraction.',
+      'No. The EPA does not routinely recommend using household bleach for mold cleanup on porous materials like drywall and framing lumber. Bleach is primarily a surface disinfectant and cannot penetrate porous building materials to remove embedded mold growth, and dead mold spores can still trigger allergic reactions. Effective remediation requires physical removal of contaminated porous materials, HEPA vacuuming, and resolving the underlying moisture source.',
   },
 
   // Realistic Costs & Pricing Factors

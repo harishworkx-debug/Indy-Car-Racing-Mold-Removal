@@ -23,7 +23,25 @@ export default function Contact() {
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    // Front-end state feedback; can be connected to CRM or API endpoint
+    if (typeof window !== 'undefined') {
+      const w = window as unknown as {
+        gtag?: (...args: unknown[]) => void;
+        dataLayer?: Record<string, unknown>[];
+      };
+      if (typeof w.gtag === 'function') {
+        w.gtag('event', 'generate_lead', {
+          event_category: 'contact_form',
+          page_path: window.location.pathname,
+        });
+      }
+      if (Array.isArray(w.dataLayer)) {
+        w.dataLayer.push({
+          event: 'generate_lead',
+          form_name: 'contact_inquiry',
+          page_path: window.location.pathname,
+        });
+      }
+    }
     setFormSubmitted(true);
   };
 
@@ -344,7 +362,7 @@ export default function Contact() {
                 </div>
                 <div className="flex items-start gap-2 bg-white p-3 rounded-lg border border-amber-200">
                   <span className="text-teal-700 font-bold">3.</span>
-                  <span><strong>Avoid bleach on drywall:</strong> Chlorine evaporates while water feeds the roots, triggering rapid regrowth.</span>
+                  <span><strong>Avoid bleach on drywall:</strong> Bleach does not penetrate porous materials to remove embedded mold.</span>
                 </div>
                 <div className="flex items-start gap-2 bg-white p-3 rounded-lg border border-amber-200">
                   <span className="text-teal-700 font-bold">4.</span>

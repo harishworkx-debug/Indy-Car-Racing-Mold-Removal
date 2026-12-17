@@ -178,7 +178,7 @@ export const services: ServiceDetail[] = [
       {
         question: 'Can I remove mold myself with household bleach?',
         answer:
-          'Bleach is ineffective on porous surfaces like drywall, wood framing, and carpet. Bleach consists largely of water; the chlorine evaporates rapidly on the surface while water penetrates deep into porous fibers, actually feeding dormant fungal hyphae and causing aggressive regrowth. Professional remediation utilizes EPA-registered penetrating biocides and physical extraction.',
+          'Bleach is not recommended for porous surfaces like drywall, wood framing, and carpet. It only acts on non-porous surfaces and cannot remove mold embedded inside porous materials, and dead mold fragments can still trigger reactions. Effective remediation requires physical extraction, containment, HEPA filtration, and fixing the moisture source.',
       },
       {
         question: 'How long does a typical mold removal job take?',
